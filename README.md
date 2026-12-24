@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi all, I'm JustOrangutan72
 
-<!--
-**JustOrangutan72/JustOrangutan72** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Product engineer · Refactoring my side projects
 
-Here are some ideas to get you started:
+**What do you work with?**
+Bash, Swift & iOS, Zig, Dart, JavaScript.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do?**
+I'm a product engineer. Making bits behave. Based in Denver, USA.
+
+**What are you interested in?**
+Mostly CSS and distributed systems.
+
+_Cheers!_
